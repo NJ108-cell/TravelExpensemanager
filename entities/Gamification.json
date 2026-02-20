@@ -1,0 +1,79 @@
+{
+  "name": "Gamification",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "User email reference"
+    },
+    "total_points": {
+      "type": "integer",
+      "default": 0,
+      "description": "Total points earned"
+    },
+    "level": {
+      "type": "integer",
+      "default": 1,
+      "description": "User level"
+    },
+    "badges": {
+      "type": "array",
+      "description": "Array of earned badges",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "streak_days": {
+      "type": "integer",
+      "default": 0,
+      "description": "Consecutive days of logging trips"
+    },
+    "last_activity_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Last trip logged date"
+    },
+    "trips_completed": {
+      "type": "integer",
+      "default": 0,
+      "description": "Total trips completed"
+    },
+    "distance_traveled": {
+      "type": "number",
+      "default": 0,
+      "description": "Total distance in km"
+    },
+    "active_challenges": {
+      "type": "array",
+      "description": "Active challenges",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "progress": {
+            "type": "number"
+          },
+          "target": {
+            "type": "number"
+          },
+          "reward": {
+            "type": "integer"
+          },
+          "completed": {
+            "type": "boolean"
+          }
+        }
+      },
+      "default": []
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}

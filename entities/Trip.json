@@ -1,0 +1,120 @@
+{
+  "name": "Trip",
+  "type": "object",
+  "properties": {
+    "trip_number": {
+      "type": "string",
+      "description": "Unique trip identifier"
+    },
+    "origin_lat": {
+      "type": "number",
+      "description": "Origin latitude"
+    },
+    "origin_long": {
+      "type": "number",
+      "description": "Origin longitude"
+    },
+    "origin_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Departure time from origin"
+    },
+    "origin_name": {
+      "type": "string",
+      "description": "Origin location name"
+    },
+    "destination_lat": {
+      "type": "number",
+      "description": "Destination latitude"
+    },
+    "destination_long": {
+      "type": "number",
+      "description": "Destination longitude"
+    },
+    "destination_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Arrival time at destination"
+    },
+    "destination_name": {
+      "type": "string",
+      "description": "Destination location name"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "walking",
+        "bicycle",
+        "motorcycle",
+        "car",
+        "bus",
+        "train",
+        "metro",
+        "auto_rickshaw",
+        "taxi",
+        "other"
+      ],
+      "description": "Mode of transportation"
+    },
+    "distance": {
+      "type": "number",
+      "description": "Trip distance in kilometers"
+    },
+    "purpose": {
+      "type": "string",
+      "enum": [
+        "work",
+        "education",
+        "shopping",
+        "recreation",
+        "healthcare",
+        "social",
+        "personal_business",
+        "other"
+      ],
+      "description": "Purpose of trip"
+    },
+    "companions": {
+      "type": "integer",
+      "description": "Number of companions",
+      "default": 0
+    },
+    "frequency": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly",
+        "monthly",
+        "occasional",
+        "one_time"
+      ],
+      "description": "Trip frequency"
+    },
+    "cost": {
+      "type": "number",
+      "description": "Trip cost in currency",
+      "default": 0
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes or comments"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "submitted"
+      ],
+      "default": "draft",
+      "description": "Trip submission status"
+    }
+  },
+  "required": [
+    "origin_lat",
+    "origin_long",
+    "destination_lat",
+    "destination_long",
+    "mode",
+    "purpose"
+  ]
+}

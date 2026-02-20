@@ -1,0 +1,24 @@
+{
+  "name": "OfflineTrip",
+  "type": "object",
+  "properties": {
+    "trip_data": {
+      "type": "object",
+      "description": "Stored trip data",
+      "additionalProperties": true
+    },
+    "synced": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether trip has been synced to main Trip entity"
+    },
+    "sync_attempts": {
+      "type": "integer",
+      "default": 0,
+      "description": "Number of sync attempts"
+    }
+  },
+  "required": [
+    "trip_data"
+  ]
+}
