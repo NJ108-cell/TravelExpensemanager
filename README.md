@@ -1,28 +1,43 @@
-<div align="center">
+# Travel Expense Manager
 
-# 🚚 Travel Expense Manager
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/TravelExpensemanager?style=flat-square)](https://github.com/NJ108-cell/TravelExpensemanager/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/TravelExpensemanager?style=flat-square&branch=master)](https://github.com/NJ108-cell/TravelExpensemanager/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/TravelExpensemanager?style=flat-square)](https://github.com/NJ108-cell/TravelExpensemanager)
 
-### Smart trip-cost tracking and operational finance management for bikers, exporters, importers, loaders, and logistics operators.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/TravelExpensemanager) · [Issues](https://github.com/NJ108-cell/TravelExpensemanager/issues) · [Commits](https://github.com/NJ108-cell/TravelExpensemanager/commits/master) · [Releases](https://github.com/NJ108-cell/TravelExpensemanager/releases)
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Database-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![CSV Export](https://img.shields.io/badge/Export-CSV%20%7C%20Excel-16a34a?style=for-the-badge)
-![Logistics](https://img.shields.io/badge/Use%20Case-Transport%20%26%20Logistics-f59e0b?style=for-the-badge)
-![Trip Analytics](https://img.shields.io/badge/Focus-Trip%20Profit%20Tracking-7c3aed?style=for-the-badge)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode" alt="Tech stack icons" />
+TravelExpensemanager organizes travel-related costs for trip planning and operational finance.  
+It helps users record and categorize expenses and review spending.  
+The README documents role-oriented use cases and the project’s setup workflow.  
 
-<br/><br/>
+## Features
 
-<img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="180" alt="moving truck gif" />
-<img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="180" alt="moving road gif" />
-<img src="https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif" width="180" alt="delivery motion gif" />
+- Record and categorize travel expenses.
+- Review trip spending and budget information.
+- Support travel and logistics-related expense workflows.
 
-</div>
+## Technology stack
 
----
+- **Languages / implementation:** CSS, HTML, JavaScript, TypeScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Follow the installation and run instructions in the detailed documentation below.
+
+## Usage
+
+Use the project-specific commands and workflows documented below.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🌍 Overview
 
