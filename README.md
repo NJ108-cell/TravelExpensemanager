@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/TravelExpensemanager) · [Issues](https://github.com/NJ108-cell/TravelExpensemanager/issues) · [Commits](https://github.com/NJ108-cell/TravelExpensemanager/commits/master) · [Releases](https://github.com/NJ108-cell/TravelExpensemanager/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>TRAVEL LEDGER / TRIP VIEW</strong><br>Keep trip costs organized by category, budget, and reporting needs from one travel-focused workspace.</td><td align="center"><code>TRIP</code><br>↓<br><code>SPEND</code><br>↓<br><code>REPORT</code></td></tr></table>
+
+<details><summary>Open the travel-finance guide</summary>
+
+[Key features](#key-features) · [Capabilities](#main-capabilities) · [Architecture](#system-architecture)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Use the project-specific commands and workflows documented below.
 
 ## Detailed documentation
 
-## 🌍 Overview
+##  Overview
 
 **Travel Expense Manager** is a real-world expense tracking system built for transport-heavy operations where every trip affects profitability. It helps users record, categorize, monitor, and analyze trip-related expenses such as fuel, tolls, maintenance, loading charges, and miscellaneous operational costs.
 
@@ -47,7 +54,7 @@ Whether the user is a **delivery biker**, **exporter**, **importer**, or **logis
 
 ---
 
-## 🎯 Why This Project
+##  Why This Project
 
 Travel and logistics operations involve many moving costs that are often tracked manually or inconsistently. That leads to poor visibility into profit margins, missed expenses, and weak cost control.
 
@@ -63,7 +70,7 @@ This system is built to solve that by offering:
 
 ## ✨ Key Features
 
-### 🧾 Expense Tracking
+###  Expense Tracking
 - Fuel costs
 - Toll charges
 - Food and accommodation
@@ -71,14 +78,14 @@ This system is built to solve that by offering:
 - Loading and unloading charges
 - Miscellaneous trip expenses
 
-### 📦 Role-Specific Utility
+###  Role-Specific Utility
 Designed for:
-- 🏍️ Bikers
-- 📦 Exporters
-- 📥 Importers
-- 🚛 Loaders and logistics operators
+-  Bikers
+-  Exporters
+-  Importers
+-  Loaders and logistics operators
 
-### 📊 Financial Control
+###  Financial Control
 - Categorized expense records
 - Budget limit monitoring
 - Revenue vs trip-cost comparison
@@ -87,7 +94,7 @@ Designed for:
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technologies |
 |------|--------------|
@@ -99,7 +106,7 @@ Designed for:
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```mermaid
 flowchart LR
@@ -115,7 +122,7 @@ flowchart LR
 
 ---
 
-## 📌 Main Capabilities
+##  Main Capabilities
 
 | Capability | Description |
 |-----------|-------------|
@@ -127,7 +134,7 @@ flowchart LR
 
 ---
 
-## 👥 Use Cases
+##  Use Cases
 
 - **Delivery bikers** tracking daily fuel and trip spending.
 - **Exporters** calculating logistics and shipment margins.
@@ -137,7 +144,7 @@ flowchart LR
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```bash
 travel-expense-manager/
@@ -149,7 +156,7 @@ travel-expense-manager/
 
 ---
 
-## ⚙️ Installation Guide
+## ⚙ Installation Guide
 
 ### 1. Clone the repository
 
@@ -166,7 +173,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ How to Run
+## ▶ How to Run
 
 ```bash
 python main.py
@@ -174,7 +181,7 @@ python main.py
 
 ---
 
-## 📈 Example Workflow
+##  Example Workflow
 
 1. Create or select a trip.
 2. Add expenses such as fuel, tolls, meals, or maintenance.
@@ -185,7 +192,7 @@ python main.py
 
 ---
 
-## 💡 Project Value
+##  Project Value
 
 This project brings **financial discipline** into travel and logistics operations where money often leaks through poor recording and manual bookkeeping.
 
@@ -198,7 +205,7 @@ It helps professionals answer critical questions quickly:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Mobile app integration
 - Cloud-based dashboard
@@ -210,7 +217,7 @@ It helps professionals answer critical questions quickly:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome.
 
@@ -230,6 +237,6 @@ git push origin feature/improve-trip-reporting
 
 <div align="center">
 
-### 🚛 Track every trip. Control every rupee. Protect every margin.
+###  Track every trip. Control every rupee. Protect every margin.
 
 </div>
