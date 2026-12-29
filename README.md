@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>TRAVEL LEDGER / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/TravelExpensemanager/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/TravelExpensemanager?style=for-the-badge&amp;color=38BDF8&amp;logo=github&amp;logoColor=white" alt="TravelExpensemanager Stars"></a> <a href="https://github.com/NJ108-cell/TravelExpensemanager/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/TravelExpensemanager?style=for-the-badge&amp;color=38BDF8&amp;logo=github&amp;logoColor=white" alt="TravelExpensemanager Forks"></a> <a href="https://github.com/NJ108-cell/TravelExpensemanager/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/TravelExpensemanager?style=for-the-badge&amp;color=38BDF8&amp;logo=github&amp;logoColor=white" alt="TravelExpensemanager Issues"></a> <a href="https://github.com/NJ108-cell/TravelExpensemanager/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/TravelExpensemanager?style=for-the-badge&amp;color=38BDF8&amp;logo=github&amp;logoColor=white" alt="TravelExpensemanager Contributors"></a> <a href="https://github.com/NJ108-cell/TravelExpensemanager/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/TravelExpensemanager?style=for-the-badge&amp;color=38BDF8&amp;logo=github&amp;logoColor=white" alt="TravelExpensemanager Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/TravelExpensemanager/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/TravelExpensemanager/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/TravelExpensemanager/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/TravelExpensemanager/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/TravelExpensemanager) · [Commit history](https://github.com/NJ108-cell/TravelExpensemanager/commits) · [Release history](https://github.com/NJ108-cell/TravelExpensemanager/releases)
+
+</details>
+
 ## Overview
 
 TravelExpensemanager organizes travel-related costs for trip planning and operational finance.  
